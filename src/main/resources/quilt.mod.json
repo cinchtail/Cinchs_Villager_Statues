@@ -33,6 +33,7 @@
       "modmenu.modrinth": "${mod_modrinth}",
       "modmenu.kofi": "${mod_kofi}",
       "modmenu.youtube": "${mod_youtube}"
-    }
+    },
+    "update_checker": true
   }
 }
